@@ -1,16 +1,14 @@
 # Hey, I'm ChilledCB 👋
 
-I'm an A Level student with a passion for building things on the web and I am planning to study Engineering.
+I'm an A Level student with a passion for building things.
 
 - 🎓 Currently studying A Level Physics, Maths and Music
 - 🌐 Building web apps with JavaScript, HTML & CSS
 - 🤖 Exploring AI integrations and automation
-- 🎹 Playing piano when I'm not coding
-- 🔐 Interested in Cybersecurity
+- 🎹 I play piano.
+- 🔐 I am ionterested in large language models and machine learning.
 
 ---
-
-## 🛠️ Tech Stack
 
 ### Languages
 <div align="centre">

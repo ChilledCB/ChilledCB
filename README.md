@@ -2,11 +2,11 @@
 
 I'm an A Level student with a passion for building things.
 
-- 🎓 Currently studying A Level Physics, Maths and Music
+- 🎓 Studied A Level Physics, Maths and Music
 - 🌐 Building web apps with JavaScript, HTML & CSS
 - 🤖 Exploring AI integrations and automation
 - 🎹 I play piano.
-- 🔐 I am ionterested in large language models and machine learning.
+- 🔐 I am ionterested in AI, large language models and machine learning.
 
 ---
 

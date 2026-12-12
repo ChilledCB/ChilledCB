@@ -1,12 +1,12 @@
 # Hey, I'm ChilledCB 👋
 
-I'm an A Level student with a passion for building things.
+I'm an AI Researcher with a passion for building things.
 
 - 🎓 Studied A Level Physics, Maths and Music
 - 🌐 Building web apps with JavaScript, HTML & CSS
 - 🤖 Exploring AI integrations and automation
 - 🎹 I play piano.
-- 🔐 I am ionterested in AI, large language models and machine learning.
+- 🔐 I am interested in AI, large language models and machine learning.
 
 ---
 
